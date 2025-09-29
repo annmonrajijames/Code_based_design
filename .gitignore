@@ -1,5 +1,17 @@
+# 3D model exports
 *.stl
 *.step
 *.stp
 *.amf
 *.3mf
+
+# CadQuery editor / Jupyter
+.cq
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
