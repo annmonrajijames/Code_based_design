@@ -5,6 +5,7 @@ import math
 first_len = 5.0    # length of the first segment (mm)
 second_len = 5.0   # length of the second segment (mm)
 third_len = 5.0    # length of the third segment (mm)
+fourth_len = 5.0   # length of the fourth segment (mm)
 angle1_deg = 45.0  # first segment angle relative to X-axis
 angle3_deg = 225.0 # third segment angle relative to X-axis
 
@@ -24,6 +25,7 @@ result = (
       .line(dx1, dy1)          # 5 mm at 45° to X-axis
       .line(second_len, 0)     # 5 mm at 0° (along X-axis)
       .line(dx3, dy3)          # 5 mm at 225° to X-axis
+  .line(fourth_len, 0)     # 5 mm at 0° (along X-axis)
       .wire()                  # make an explicit wire from the segments
 )
 
